@@ -7,7 +7,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 ROOT = Path(__file__).parent
-DATA = ROOT / "data"
+DATA = ROOT / "data" if (ROOT / "data" / "provinces.csv").exists() else ROOT
 COLOR = "#087F78"
 
 st.set_page_config(page_title="Santé & Territoires | TTA", page_icon="🩺", layout="wide")
