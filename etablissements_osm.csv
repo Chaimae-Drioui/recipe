@@ -1,0 +1,65 @@
+osm_id,name,latitude,longitude,province_declaree,id_unique,geometry,province,province_geo
+node/12846726229,C. d'oncologie d'Al Hoceima,35.2373441,-3.928308,Al Hoceima,node/12846726229,POINT (-3.928308 35.2373441),Al Hoceima,Al Hoceima
+node/8377190516,Centre Hospitalier Provincial Mohammed VI,35.1957408,-3.8875079,Al Hoceima,node/8377190516,POINT (-3.8875079 35.1957408),Al Hoceima,Al Hoceima
+way/1206485292,Centre Sante Ait Youssef Ou Ali,35.17384605,-3.8711352449463847,Al Hoceima,way/1206485292,POINT (-3.8711352449463847 35.17384605),Al Hoceima,Al Hoceima
+way/150856463,Clinique Bades,35.23376935,-3.9254828643849233,Al Hoceima,way/150856463,POINT (-3.9254828643849233 35.23376935),Al Hoceima,Al Hoceima
+node/10920276384,Health Center Imzouren,35.1455755,-3.8525583,Al Hoceima,node/10920276384,POINT (-3.8525583 35.1455755),Al Hoceima,Al Hoceima
+way/789174103,Hôpital Mohamed V,35.238847050000004,-3.9390380398065385,Al Hoceima,way/789174103,POINT (-3.9390380398065385 35.238847050000004),Al Hoceima,Al Hoceima
+way/789267614,مستشفى حمان الفطواكي ايت عزة,34.94469685,-4.327530524141588,Al Hoceima,way/789267614,POINT (-4.327530524141588 34.94469685),Al Hoceima,Al Hoceima
+node/13789136904,مستشفى عمومي,34.768882,-4.526105,Al Hoceima,node/13789136904,POINT (-4.526105 34.768882),Al Hoceima,Al Hoceima
+way/478960842,,35.10370935,-3.840591065596025,Al Hoceima,way/478960842,POINT (-3.840591065596025 35.10370935),Al Hoceima,Al Hoceima
+relation/4075323,Centre provincial spécialisé de psychiatrie,35.16899855,-5.263432558365755,Chefchaouen,relation/4075323,POINT (-5.263432558365755 35.16899855),Chefchaouen,Chefchaouen
+way/305583432,Hopital Mohamed V,35.1684934,-5.271244606634219,Chefchaouen,way/305583432,POINT (-5.271244606634219 35.1684934),Chefchaouen,Chefchaouen
+way/297605167,Hôpital Mohamed V,35.168660149999994,-5.270976618345744,Chefchaouen,way/297605167,POINT (-5.270976618345744 35.168660149999994),Chefchaouen,Chefchaouen
+node/3195514325,Hôpital Mohammed V,35.1690506,-5.2703159,Chefchaouen,node/3195514325,POINT (-5.2703159 35.1690506),Chefchaouen,Chefchaouen
+way/380117212,Hôpital psychiatrique,35.1750356,-5.285543178110908,Chefchaouen,way/380117212,POINT (-5.285543178110908 35.1750356),Chefchaouen,Chefchaouen
+way/789300603,"""Centre de Santé Urbain """"Oulad Hmaid""""""",34.99553535,-5.9061766149388335,Larache,way/789300603,POINT (-5.9061766149388335 34.99553535),Larache,Larache
+way/789778445,Hopital Provincial de Ksar El Kébir,34.993954,-5.902980138470978,Larache,way/789778445,POINT (-5.902980138470978 34.993954),Larache,Larache
+node/12815056754,Hôpital Princesse Lalla Meriem,35.1857703,-6.1568307,Larache,node/12815056754,POINT (-6.1568307 35.1857703),Larache,Larache
+node/12815139758,Polyclinique Lixus,35.1806608,-6.1463313,Larache,node/12815139758,POINT (-6.1463313 35.1806608),Larache,Larache
+way/789800644,Centre De Sante Martil,35.61979395,-5.274076971450535,Mdiq-Fnideq,way/789800644,POINT (-5.274076971450535 35.61979395),M'diq-Fnideq,M'diq-Fnideq
+way/293247182,Hopital Mohamed 6,35.69168225,-5.330061460427896,Mdiq-Fnideq,way/293247182,POINT (-5.330061460427896 35.69168225),M'diq-Fnideq,M'diq-Fnideq
+node/13779782207,Hôpital de Jour Martil,35.619051,-5.28817,Mdiq-Fnideq,node/13779782207,POINT (-5.28817 35.619051),M'diq-Fnideq,M'diq-Fnideq
+node/13766599702,المركز الصحي القلعة,35.6809426,-5.3298389,Mdiq-Fnideq,node/13766599702,POINT (-5.3298389 35.6809426),M'diq-Fnideq,M'diq-Fnideq
+node/13760199101,مركز الزهراء للحجامة و العلاج البديل,35.6079982,-5.2704884,Mdiq-Fnideq,node/13760199101,POINT (-5.2704884 35.6079982),M'diq-Fnideq,M'diq-Fnideq
+node/13765658301,مستشفى العهد الجديد,35.624602,-5.290814,Mdiq-Fnideq,node/13765658301,POINT (-5.290814 35.624602),M'diq-Fnideq,M'diq-Fnideq
+way/248718105,Abi Kacem Zehraoui أبي قاسم الزهراوي,34.7990477,-5.58824674866262,Ouezzane,way/248718105,POINT (-5.58824674866262 34.7990477),Ouezzane,Ouezzane
+node/12815486727,Centre de Santé Urbain 9 Juillet,34.8017803,-5.5767769,Ouezzane,node/12815486727,POINT (-5.5767769 34.8017803),Ouezzane,Ouezzane
+node/12815486726,Centre de Santé Urbain المركز الصحي الحضري,34.7974555,-5.5789704,Ouezzane,node/12815486726,POINT (-5.5789704 34.7974555),Ouezzane,Ouezzane
+node/12815516503,Hôpital Abou El Kacem Zahraoui_Ouazzane مستشفى أبو القاسم الزهراوي وزان,34.7990076,-5.5882348,Ouezzane,node/12815516503,POINT (-5.5882348 34.7990076),Ouezzane,Ouezzane
+node/12815486724,Projet Centre Hospitalier Provincial d'Ouezzane,34.8036143,-5.5597105,Ouezzane,node/12815486724,POINT (-5.5597105 34.8036143),Ouezzane,Ouezzane
+node/12815486728,مصحة متعددة الاختصاصات وزان دار الضمانة,34.7965183,-5.5644632,Ouezzane,node/12815486728,POINT (-5.5644632 34.7965183),Ouezzane,Ouezzane
+way/1326144502,AKDITAL : Hôpital Privé de Tanger,35.7444362,-5.861913085461479,Tanger Assilah,way/1326144502,POINT (-5.861913085461479 35.7444362),Tanger-Assilah,Tanger-Assilah
+node/12729460358,APEX Dental Clinic,35.7757254,-5.8046245,Tanger Assilah,node/12729460358,POINT (-5.8046245 35.7757254),Tanger-Assilah,Tanger-Assilah
+way/871505068,CHU de Tanger-Tétouan-Al Hoceima,35.683558950000005,-5.926398164050807,Tanger Assilah,way/871505068,POINT (-5.926398164050807 35.683558950000005),Tanger-Assilah,Tanger-Assilah
+way/587335799,Centre Ahmad Bin Zayed Al Nahyan De Traitement des Cancers,35.68299605,-5.922050447903994,Tanger Assilah,way/587335799,POINT (-5.922050447903994 35.68299605),Tanger-Assilah,Tanger-Assilah
+node/13067630487,Centre de Santé Said Noussairi,35.7706014,-5.8146093,Tanger Assilah,node/13067630487,POINT (-5.8146093 35.7706014),Tanger-Assilah,Tanger-Assilah
+node/13827510345,Clinique Riad Marshan,35.7869368,-5.8201577,Tanger Assilah,node/13827510345,POINT (-5.8201577 35.7869368),Tanger-Assilah,Tanger-Assilah
+node/12846991817,Clinique Tingis,35.7708912,-5.8072381,Tanger Assilah,node/12846991817,POINT (-5.8072381 35.7708912),Tanger-Assilah,Tanger-Assilah
+way/789177945,Croissant Rouge,35.77773605,-5.810034367321997,Tanger Assilah,way/789177945,POINT (-5.810034367321997 35.77773605),Tanger-Assilah,Tanger-Assilah
+way/789166411,Hopital Italien المستشفى الإيطالي,35.7845861,-5.8212493,Tanger Assilah,way/789166411,POINT (-5.8212493 35.7845861),Tanger-Assilah,Tanger-Assilah
+node/12815618481,Hôpital,35.4647749,-6.0269395,Tanger Assilah,node/12815618481,POINT (-6.0269395 35.4647749),Tanger-Assilah,Tanger-Assilah
+way/564951388,Hôpital Espagnol,35.7782441,-5.82256786927759,Tanger Assilah,way/564951388,POINT (-5.82256786927759 35.7782441),Tanger-Assilah,Tanger-Assilah
+node/12815701962,Hôpital Le Croissant Rouge d'Asilah,35.4677114,-6.0344082,Tanger Assilah,node/12815701962,POINT (-6.0344082 35.4677114),Tanger-Assilah,Tanger-Assilah
+way/122398955,Hôpital Mohammed V,35.77819065,-5.828326240471746,Tanger Assilah,way/122398955,POINT (-5.828326240471746 35.77819065),Tanger-Assilah,Tanger-Assilah
+way/475665966,Hôpital Mohammed VI,35.751050250000006,-5.828381122497039,Tanger Assilah,way/475665966,POINT (-5.828381122497039 35.751050250000006),Tanger-Assilah,Tanger-Assilah
+way/1189867407,International Clinic of Tangier,35.771515949999994,-5.785211034549265,Tanger Assilah,way/1189867407,POINT (-5.785211034549265 35.771515949999994),Tanger-Assilah,Tanger-Assilah
+way/511059739,Polyclinique CNSS,35.7754238,-5.769900717919717,Tanger Assilah,way/511059739,POINT (-5.769900717919717 35.7754238),Tanger-Assilah,Tanger-Assilah
+way/358688501,hôpital al kortobi,35.789508850000004,-5.818394202317037,Tanger Assilah,way/358688501,POINT (-5.818394202317037 35.789508850000004),Tanger-Assilah,Tanger-Assilah
+node/13762411301,المركز الصحي الحضري الدرادب,35.7872652,-5.8343749,Tanger Assilah,node/13762411301,POINT (-5.8343749 35.7872652),Tanger-Assilah,Tanger-Assilah
+node/13770363904,مصحة الرازي,35.783576,-5.826432,Tanger Assilah,node/13770363904,POINT (-5.826432 35.783576),Tanger-Assilah,Tanger-Assilah
+node/10558675910,,35.6842694,-5.926075,Tanger Assilah,node/10558675910,POINT (-5.926075 35.6842694),Tanger-Assilah,Tanger-Assilah
+way/411183375,,35.68318455,-5.921829660231994,Tanger Assilah,way/411183375,POINT (-5.921829660231994 35.68318455),Tanger-Assilah,Tanger-Assilah
+way/736805477,Centre De sante Saadina,35.60669335,-5.449901985452556,Tetouan,way/736805477,POINT (-5.449901985452556 35.60669335),Tetouan,Tetouan
+way/737744536,Centre Médical Boujarrah,35.5901576,-5.351714721805897,Tetouan,way/737744536,POINT (-5.351714721805897 35.5901576),Tetouan,Tetouan
+way/737752781,Centre de Sante Touila,35.580972149999994,-5.362440768514453,Tetouan,way/737752781,POINT (-5.362440768514453 35.580972149999994),Tetouan,Tetouan
+way/150999624,Centre de dialyse Arrayane,35.58451455,-5.346770080316704,Tetouan,way/150999624,POINT (-5.346770080316704 35.58451455),Tetouan,Tetouan
+node/1596542299,Clinique Rif,35.5867664,-5.3469081,Tetouan,node/1596542299,POINT (-5.3469081 35.5867664),Tetouan,Tetouan
+way/211974412,Clinique Tétouan,35.570718850000006,-5.385220176844921,Tetouan,way/211974412,POINT (-5.385220176844921 35.570718850000006),Tetouan,Tetouan
+way/211899564,Clinique an-Nakhil,35.5689266,-5.382189791424969,Tetouan,way/211899564,POINT (-5.382189791424969 35.5689266),Tetouan,Tetouan
+way/789181764,Clinique croissant Rouge,35.5714181,-5.387463010394623,Tetouan,way/789181764,POINT (-5.387463010394623 35.5714181),Tetouan,Tetouan
+way/150999396,Clinique rif,35.58681825,-5.346791671383627,Tetouan,way/150999396,POINT (-5.346791671383627 35.58681825),Tetouan,Tetouan
+way/1242229574,Hospital Ben Karrich,35.51023565,-5.423126478862461,Tetouan,way/1242229574,POINT (-5.423126478862461 35.51023565),Tetouan,Tetouan
+node/2193213076,Hôpital Espagnol,35.5723502,-5.3877507,Tetouan,node/2193213076,POINT (-5.3877507 35.5723502),Tetouan,Tetouan
+way/484204214,Hôpital Sanyat Rmel,35.57333675,-5.355691627239587,Tetouan,way/484204214,POINT (-5.355691627239587 35.57333675),Tetouan,Tetouan
+way/1547030549,مستشفى بني سعيد,35.422888,-5.121657895186313,Tetouan,way/1547030549,POINT (-5.121657895186313 35.422888),Tetouan,Tetouan
